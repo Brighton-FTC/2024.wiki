@@ -2,7 +2,7 @@
 
 ## Libraries
 * [FTCLib](https://docs.ftclib.org/ftclib/) - The main library we are using. I can't stress how useful the shortcuts it provides are!
-* [Brighton College Library]() - Our custom library contained in the TeamCode module`/.../.libs.brightonCollege`, using FTCLib and adding more functionality.
+<!--* [Brighton College Library]() - Our custom library contained in the TeamCode module`/.../.libs.brightonCollege`, using FTCLib and adding more functionality.-->
 ---
 ## Central FTC <abbr title="Application Programming Interface">API</abbr>
 * [FTC Javadoc](https://javadoc.io/doc/org.firstinspires.ftc) - The documentation for each function in the FTC's core code
