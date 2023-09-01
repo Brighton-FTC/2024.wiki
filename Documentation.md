@@ -1,7 +1,7 @@
 # Documentation
 
 ## Libraries
-* [FTCLib](https://docs.ftclib.org/ftclib/) - The main library we are using. I can't stress how useful the shortcut it provides are!
+* [FTCLib](https://docs.ftclib.org/ftclib/) - The main library we are using. I can't stress how useful the shortcuts it provides are!
 * [Brighton College Library]() - Our custom library contained in the TeamCode module`/.../.libs.brightonCollege`, using FTCLib and adding more functionality.
 ---
 ## Central FTC <abbr title="Application Programming Interface">API</abbr>
