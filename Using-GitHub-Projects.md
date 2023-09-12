@@ -3,6 +3,16 @@
 
 * [🎥 Alternatively, please see this video. (It also includes **branches and merging, which we aren't using this year**.)](https://brightoncollege.sharepoint.com/:v:/r/sites/RoboticsClub479/Shared%20Documents/Programmers%20General/Electronics%20and%20coding%20presentations/04_GitHubProjectsAndPullRequests.mp4?csf=1&web=1&e=3RqJaq)
 
+## Important: Labels
+Each task is given one or more **labels**, and these are custom categories making it clear how you should implement the code to avoid collaboration merge conflicts. Please see the descriptions below, or click on the "Click for label meanings" task in the project:
+
+Label|Meaning
+---|---
+🤖 `ftc-autonomous` | Code to be run in the autonomous period (no human interaction)
+🎮 `ftc-drivercontrolled` | Code to be run in the driver-controlled (AKA TeleOp[erated]) period (human with gamepad)
+📦 `ftc-component` | Code to be written as a separate component Java class in the `components` folder
+🚪 `ftc-opmode` | Code to be written as an OpMode (code entrypoint) - pay attention to whether it is an Autonomous or TeleOp OpMode.
+
 ## Creating a task
 
 This could be a bug you found in the code while testing, or 
@@ -23,7 +33,7 @@ In the `Board` view|In the `Table` view
 6. You can repeat steps 4-5 in the future to add any more details.
 7. Click `Convert to Issue` on the right, and select `2024`.
 ![image](https://user-images.githubusercontent.com/69071853/213863294-c2077fd7-cda3-428a-9f0b-77bbc8bbdb51.png)
-8. Click the button next to `Labels` and select the team(s) this is for.
+8. Click the button next to `Labels` and select labels as given above.
 9. Do the same for `Assignees`, for whoever the task is for, if it has been agreed.
 
 8|9
