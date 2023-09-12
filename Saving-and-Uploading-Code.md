@@ -8,7 +8,7 @@ Once you have made changes to the code, please follow the instructions below to 
 2. Once this has been completed, **Pull** the changes that others have made.
 > ![image](https://user-images.githubusercontent.com/69071853/202842238-9beff2cf-f9b3-45f1-a200-8178ade04e08.png)
 
-3. After you have **made changes** to the code, they will show up on the right-hand-side of the screen. Add a title and description for your change, and click **Commit to `master`**.
+3. After you have **made changes** to the code, they will show up on the right-hand-side of the screen. Add a title and description for your change, and click **Commit to `main`**.
 > ![image](https://user-images.githubusercontent.com/69071853/202842988-4dfd1ca1-7599-447a-9802-a166c9445d5f.png)
 
 4. Click **Push origin** to upload your changes.
