@@ -11,7 +11,8 @@
     * Click "Copy address as text".
     * ![image](https://user-images.githubusercontent.com/69071853/200111096-c2b889c3-f470-4a48-851b-eec647cd589a.png)
   * Download and Install [GitHub Desktop](https://desktop.github.com/), or use Git in another way if you know how to.
-    * In GitHub Desktop, navigate to File>Clone Repository
+    * In GitHub Desktop, log in with your GitHub account then click "Finish".
+    * Navigate to File>Clone Repository
       * Type and select `Brighton-FTC/2024`
       * In the address box, select all and `Ctrl+V`. This pastes the path of the project folder you created.
       * Click "Clone".
