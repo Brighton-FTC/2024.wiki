@@ -5,6 +5,7 @@
 |[What's what in the code](#whats-what-in-the-code)|
 |[Creating an OpMode](#creating-an-opmode)|
 |[OpMode Examples](#opmode-examples)|
+|[Creating a Component](#creating-a-component)|
 |[Testing Code](#testing-code)|
 
 ### What's what in the code
@@ -18,7 +19,8 @@
 * `com.qualcomm.robotcore.hardware` Hardware - Use FTCLib instead of these if you can. [[Reference](https://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/package-summary.html)]
 
 ### Creating an OpMode
-> :warning: Our method of creating an OpMode with our libraries is slightly different to the vanilla methods. Please be careful when looking at other documentation.
+> ❕ If you programmed in last year's team, the code would have been slightly different. To make things simpler, this year we are ***not*** using "our own library" and instead are using the default FTCLib way of doing things.
+
 1. *Either:*
 
 a) Right-click the file and copy your OpMode from the `external.samples` folder, then paste it in our `opModes` folder (see above). Rename it (using `CamelCaseWhereWordsAreJoinedLikeThis`), click "OK", then comment out the `@Disabled` line (`Ctrl+/`)
@@ -35,7 +37,183 @@ b) Right-click our `opModes` folder, create a new Java class, give it a name, an
 |---|---|---|
 |![image](https://user-images.githubusercontent.com/69071853/204124264-751c3318-259f-4c0e-a218-6401ebf2b8f2.png)|![image](https://user-images.githubusercontent.com/69071853/204124491-fea7522d-9091-4495-be31-53f6f4a8efa0.png)|![image](https://user-images.githubusercontent.com/69071853/204124541-4904ab6e-31b5-476e-ae13-5ad02f993f9d.png)|
 
-#### Creating a component
+#### OpMode Examples
+
+> Please click a heading to view the code.
+
+<details><summary>
+
+Driver-Controlled (Iterative)
+</summary>
+
+```java
+package org.firstinspires.ftc.teamcode;
+
+import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+
+/**
+ * TODO: Fill in
+ * Description: [Fill in]
+ * Hardware:
+ *  [motor0] Unused
+ *  [motor1] Unused
+ *  [motor2] Unused
+ *  [motor3] Unused
+ *  [servo0] Unused
+ *  [servo1] Unused
+ *  [servo2] Unused
+ *  [servo3] Unused
+ * Controls:
+ *  [Button] Function
+ */
+@TeleOp(name="<OpMode name>", group="<OpMode group name>")
+public abstract class <ClassName> extends OpMode {
+    // TODO: Declare class members here
+    
+    @Override
+    public void init() {
+        // TODO: Code to run once after `INIT` is pressed
+    }
+
+    @Override
+    public void loop() {
+        // TODO: Code to run repeatedly after `PLAY` is pressed
+        CommandScheduler.getInstance().run(); // Trigger FTCLib commands if necessary
+        telemetry.update(); // Update telemetry (output stream on Driver Station)
+    }
+}
+```
+
+</details>
+
+<details><summary>
+
+Driver-Controlled (Linear)
+</summary>
+
+```java
+package org.firstinspires.ftc.teamcode;
+
+import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
+
+/**
+ * TODO: Fill in
+ * Description: [Fill in]
+ * Hardware:
+ *  [motor0] Unused
+ *  [motor1] Unused
+ *  [motor2] Unused
+ *  [motor3] Unused
+ *  [servo0] Unused
+ *  [servo1] Unused
+ *  [servo2] Unused
+ *  [servo3] Unused
+ * Controls:
+ *  [Button] Function
+ */
+@TeleOp(name="<OpMode name>", group="<OpMode group name>")
+public abstract class <ClassName> extends LinearOpMode {
+    @Override
+    public void runOpMode() {
+        // TODO: Code to run once after the `INIT` button is pressed.
+        waitForStart();
+        // TODO: Code to run once after the `PLAY` button is pressed.
+        while (opModeIsActive()) {
+            // TODO: Code to run repeatedly after the `PLAY` button is pressed and until the `STOP` button is pressed.
+            CommandScheduler.getInstance().run(); // Trigger FTCLib commands if necessary
+            telemetry.update(); // Update telemetry (output stream on Driver Station)
+        }
+    }
+}
+```
+
+</details>
+
+<details><summary>
+
+Autonomous (Iterative)
+</summary>
+
+```java
+package org.firstinspires.ftc.teamcode;
+
+import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+
+/**
+ * TODO: Fill in
+ * Description: [Fill in]
+ * Hardware:
+ *  [motor0] Unused
+ *  [motor1] Unused
+ *  [motor2] Unused
+ *  [motor3] Unused
+ *  [servo0] Unused
+ *  [servo1] Unused
+ *  [servo2] Unused
+ *  [servo3] Unused
+ */
+@Autonomous(name="<OpMode name>", group="<OpMode group name>")
+public abstract class <ClassName> extends OpMode {
+    // TODO: Declare class members here
+    
+    @Override
+    public void init() {
+        // TODO: Code to run once after `INIT` is pressed
+    }
+
+    @Override
+    public void loop() {
+        // TODO: Code to run repeatedly after `PLAY` is pressed
+        CommandScheduler.getInstance().run(); // Trigger FTCLib commands if necessary
+        telemetry.update(); // Update telemetry (output stream on Driver Station)
+    }
+}
+```
+</details>
+
+<details><summary>
+
+Autonomous (Linear)
+</summary>
+
+```java
+package org.firstinspires.ftc.teamcode;
+
+import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
+
+/**
+ * TODO: Fill in
+ * Description: [Fill in]
+ * Hardware:
+ *  [motor0] Unused
+ *  [motor1] Unused
+ *  [motor2] Unused
+ *  [motor3] Unused
+ *  [servo0] Unused
+ *  [servo1] Unused
+ *  [servo2] Unused
+ *  [servo3] Unused
+ */
+@Autonomous(name="<OpMode name>", group="<OpMode group name>")
+public abstract class <ClassName> extends LinearOpMode {
+    @Override
+    public void runOpMode() {
+        // TODO: Code to run once after the `INIT` button is pressed.
+        waitForStart();
+        // TODO: Code to run once after the `PLAY` button is pressed.
+        while (opModeIsActive()) {
+            // TODO: Code to run repeatedly after the `PLAY` button is pressed and until the `STOP` button is pressed.
+            CommandScheduler.getInstance().run(); // Trigger FTCLib commands if necessary
+            telemetry.update(); // Update telemetry (output stream on Driver Station)
+        }
+    }
+}
+```
+
+</details>
+
+2. You're now ready to use the OpMode!
+### Creating a component
 
 If you want to code a modular system like an arm, the drivetrain, an intake, etc., it is good practise to make a specific class in a specific file containing only that class in the `components` folder. Use [Javadocs to describe each method's purpose (this linked way to generate them will work in Android Studio, which is a version of "IntelliJ")](https://www.jetbrains.com/help/idea/working-with-code-documentation.html#add-new-comment). 
 
@@ -146,152 +324,6 @@ public class LiftComponent {
 ```
 
 </details>
-
-
-### OpMode Examples
-
-<details><summary>
-
-#### Driver-Controlled (Iterative)
-</summary>
-
-```java
-package org.firstinspires.ftc.teamcode.opModes;
-
-import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
-
-import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.TeleOpModeBase;
-
-/**
- * Description: [Fill in]
- * Hardware:
- *  [motor0] Unused
- *  [motor1] Unused
- *  [motor2] Unused
- *  [motor3] Unused
- *  [servo0] Unused
- *  [servo1] Unused
- *  [servo2] Unused
- *  [servo3] Unused
- * Controls:
- *  [Button] Function
- */
-@TeleOp(name="<OpMode name>", group="<OpMode group name>")
-public class <ClassName> extends TeleOpModeBase {
-    // Declare class members here
-
-    @Override
-    public void setup() {
-        // Code to run once after `INIT` is pressed
-    }
-
-    @Override
-    public void every_tick() {
-        // Code to run in a loop after `PLAY` is pressed
-    }
-}
-```
-
-</details>
-
-<details><summary>
-
-#### Autonomous (Iterative)
-</summary>
-
-```java
-package org.firstinspires.ftc.teamcode.opModes;
-
-import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
-
-import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousModeBase;
-
-/**
- * Description: [Fill in]
- * Hardware:
- *  [motor0] Unused
- *  [motor1] Unused
- *  [motor2] Unused
- *  [motor3] Unused
- *  [servo0] Unused
- *  [servo1] Unused
- *  [servo2] Unused
- *  [servo3] Unused
- */
-@Autonomous(name="<OpMode name>", group="<OpMode group name>")
-public class <ClassName> extends AutonomousModeBase {
-    // Declare class members here
-
-    @Override
-    public void setup() {
-        // Code to run once after `INIT` is pressed
-    }
-
-    @Override
-    public void every_tick() {
-        // Code to run in a loop after `PLAY` is pressed
-    }
-}
-```
-</details>
-
-<details><summary>
-
-#### Autonomous (Linear)
-</summary>
-
-```java
-package org.firstinspires.ftc.teamcode.opModes;
-
-import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
-import com.qualcomm.robotcore.util.ElapsedTime;
-
-import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousLinearModeBase;
-
-/**
- * Description: [Fill in]
- * Hardware:
- *  [motor0] Unused
- *  [motor1] Unused
- *  [motor2] Unused
- *  [motor3] Unused
- *  [servo0] Unused
- *  [servo1] Unused
- *  [servo2] Unused
- *  [servo3] Unused
- */
-@Autonomous(name="<OpMode name>", group="<OpMode group name>")
-public class <ClassName> extends AutonomousLinearModeBase {
-    // Declare class members here
-    private ElapsedTime runtime = new ElapsedTime();
-
-
-    @Override
-    public void run() {
-        // Code to run once INIT is pressed
-        waitForStart();
-        // Code to run once PLAY is pressed
-        runtime.reset();
-        // Run until the driver presses STOP
-        while (opModeIsActive()) {
-        // Code to run in a loop
-        telemetry.addData("Status", "Run Time: " + runtime.toString());
-        telemetry.update();
-        }
-    }
-}
-```
-
-</details>
-
-> Please click a heading to view the code.
-
-2. You're now ready to use the OpMode! Here are some vital classes from our library:
-* `Inputs.gamepad1` and `Inputs.gamepad2` - the [GamepadEx](https://docs.ftclib.org/ftclib/features/gamepad-extensions#gamepadex) classes for getting inputs from the driver. Please use gamepad1 most of the time. (Only works in Driver-Controlled)
-* `TelemetryContainer.getTelemetry()` - returns a [Telemetry](http://ftctechnh.github.io/ftc_app/doc/javadoc/org/firstinspires/ftc/robotcore/external/Telemetry.html) object used to print messages to the driver.
-* `HardwareMapContainer.getMap()` - returns a [HardwareMap](https://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/HardwareMap.html) needed in some situations, e.g. with FTCLib.
-* `HardwareMapContainer.motor0` through to `HardwareMapContainer.motor3` - returns a [Motor](https://docs.ftclib.org/ftclib/features/hardware/motors) plugged into the port indicated by the number.
-* `HardwareMapContainer.servo0` through to `HardwareMapContainer.servo3` - returns a [Servo](http://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/Servo.html) plugged into the port indicated by the number.
 
 ### Testing Code
 1. Anywhere, when not connected to the robot, click "Build" to check that the code can compile.
