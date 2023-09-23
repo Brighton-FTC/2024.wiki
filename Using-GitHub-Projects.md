@@ -15,7 +15,7 @@ Label|Meaning
 
 ## Creating a task
 
-This could be a bug you found in the code while testing, or 
+This task could be a bug you found in the production code while testing, or a feature that needs to be created.
 
 1. Click the `+` button to create a task
 
