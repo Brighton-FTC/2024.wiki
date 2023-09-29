@@ -11,6 +11,6 @@
 ## General
 * [FTC Control System Wiki](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki) - Detailed development environment information
 * [REV Robotics Docs](https://docs.revrobotics.com/kickoff-concepts/powerplay-2022-2023/game-breakdown) - General game information and some programming ideas
-* [Game Manual 1](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/game-manual-part-1-traditional-events.pdf) - The game rules and a thorough description, pt1
-* [Game Manual 2](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/game-manual-part-2-traditional.pdf) - The game rules and a thorough description, pt2
+* [Game Manual 1](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/game-manual-part-1-traditional-events.pdf) - The game rules and a thorough description, pt1. This contains information on judging criteria, awards available for teams, what parts can be used to build the robot, and the Engineering Portfolio.
+* [Game Manual 2](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/game-manual-part-2-traditional.pdf) - The game rules and a thorough description, pt2. This contains the game rules and information on the size of game objects and the playing field.
 * [FTC Centerstage](https://www.firstinspires.org/robotics/ftc/game-and-season) - Quicklinks & Game and Season Info about the competition this year
