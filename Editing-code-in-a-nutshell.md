@@ -23,7 +23,7 @@
 
 1. *Either:*
 
-a) Right-click the file and copy your OpMode from the `external.samples` folder, then paste it in our `opModes` folder (see above). Rename it (using `CamelCaseWhereWordsAreJoinedLikeThis`), click "OK", then comment out the `@Disabled` line (`Ctrl+/`)
+a) Right-click the file and copy your OpMode from the `external.samples` folder, then paste it in our `opModes` folder (see above). Rename it (using `PascalCaseWhereWordsAreJoinedLikeThis`), click "OK", then comment out the `@Disabled` line (`Ctrl+/`)
 
 |1|2|3|
 |---|---|---|
