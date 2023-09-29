@@ -23,6 +23,7 @@
 ### 1. [🔌 Running code on a robot](https://github.com/Brighton-FTC/2024/wiki/Running-Code-on-a-Robot)
 ### 2. [🥜 Editing code: in a nutshell](https://github.com/Brighton-FTC/2024/wiki/Editing-code-in-a-nutshell)
 ### 3. [💾 Saving and Uploading Code](https://github.com/Brighton-FTC/2024/wiki/Saving-and-Uploading-Code)
+### 4. [🌿[Team Leaders Only] Using Branches, Pull Requests, and Merging](https://github.com/Brighton-FTC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)
 ## Organisation
 ### 1. [☑️ Using GitHub Projects](https://github.com/Brighton-FTC/2024/wiki/Using-GitHub-Projects)
 
