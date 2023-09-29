@@ -1,0 +1,50 @@
+# 🌿 Using Branches, Pull Requests, and Merging
+
+> You are unlikely to need this unless you are a team leader (la-reine-c, sbottingota or 12sliu)
+
+## Theory
+* [The GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) - Please read this article first. 
+
+**As a team, we're using GitHub branches in a specific way to organise features, test them one-by-one, and only merge them into the `main` branch when a feature / bug-fix has been tested:** Here's where the true power of Git and GitHub for collaborative coding starts to become visible. You're likely only to need the "Our Flow: Coding" section but please feel free to refer to all of this when you need it.
+
+|Table of Contents|
+|---|
+|[Our Flow: Coding](#our-flow-coding)|
+|[Our Flow: Testing / Bug Fixing](#our-flow-testing--bug-fixing)|
+|[(Advanced) Updating a feature's branch with code from the `main` branch](#updating-a-features-branch-with-code-from-the-main-branch)|
+
+## Our Flow: Coding
+Here's an in-depth visual explanation of our approach, and this is how you should implement each feature from the [Project](https://github.com/Brighton-FTC/2024/wiki/Using-GitHub-Projects). It can be annoying at first, but is a technique that is widely used, avoids buggy code ending up in our robot while playing and makes testing easier.
+|Image|Description|
+|---|---|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/9ba8abec-712e-4cfc-8a2f-a973ac915e57) <sub><sup>From GitHub Training Kit, Open-Source and © 2022 GitHub, Inc. Modified.</sup></sub>|Our approach incorporates testing and team development into the GitHub Flow.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/9864a299-d40c-42ca-8534-d4410d397e9f)|In a session, a **team/person is assigned a task** (GitHub Issue) from the [Project](https://github.com/Brighton-FTC/2024/wiki/Using-GitHub-Projects). They choose who will do what part of the task, by \@mentioning usernames in the Issue description. Also add these people as "Assignees" to the right and click "Comment". Drag the task into "To Do".|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/4757a102-79bd-4bb9-94f2-3480b75b2933)|The team **creates a new branch from the main branch**, named in a sensible way that represents their task (e.g. `computer-vision-navigation` or `arm-setpoints`). Do this by clicking the "Open in New Tab" button to the right of the Project, then clicking "Create a Branch" under the "Development" area on the right. Rename the default name shown to a more logical one, in this case `swerve-tank-drive`. Ensure "Open branch with GitHub Desktop" is selected.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/066b1d50-31fa-4147-9fea-574f90c06946)|If this notification opens, ensure the box is ticked and click "Open". Otherwise, just open GitHub Desktop.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/99c301ff-4640-441b-965c-2d620f94c8c2)|Ensure you are on the correct branch for your feature by clicking "Current branch" if it is wrong and selecting the correct one.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/f6720f62-2dc7-43d4-b72a-7a6ebc6cfde8)|[Code, commit and push as normal (see Saving and Uploading Code).](https://github.com/Brighton-FTC/2024/wiki/Saving-and-Uploading-Code) Your team members' and your commits should appear in the History tab, just for the feature on this branch (click "Fetch origin" and try again if they don't). Other branches and features do not interfere with your testable code for this feature.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/1b609283-43c3-4c5f-8b44-a6d3153b2544)|When it is time to test code, or you have finished a feature as a team, you can start to submit a pull request. Click "Preview Pull Request" in GitHub Desktop and ensure that all of the code changes are correct, and that the "base" branch is "main". Now click "Create Pull Request". Then, drag the task into the "To Test" section of the GitHub Project.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/b61b39ba-857c-4373-aa86-7aef82073c99)|You will have a page from GitHub.com open. Type a description then click "Create Pull Request".|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/a904140b-ee34-481a-b000-8521108ec298)|You have now created a public pull request page that can be used for testing! Once testing has been finished, as a team we will check for bugs then merge your changes into the main branch - please do not click "Merge" yourself. The main branch will contain bug-free production-ready tested code only so can be used in our actual matches!|
+
+## Our Flow: Testing / Bug Fixing
+|Image|Description|
+|---|---|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/a6d8351d-7fd2-40f4-b184-010f5827b74a)|We will never merge code to the `main` branch without testing (unless we're rushing in a competition). The `main` branch should only contain tested, production-ready code so drivers can use our latest features whenever they want without bugs.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/b49246d2-f26a-4731-a083-24e67a4adefc)|To find the list of pull requests, navigate to the code repository (please check it is the off-season one if applicable) and under the "Pull Requests" tab click the name of the feature you want to test.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/d3dffe23-3aa9-414d-845b-5ccf4323abe9) and repeat for each file.<br/>![image](https://github.com/brightonfrc/2024/assets/69071853/d1dc0d26-1ade-426f-b07c-7021aa52006f)|Only if "This branch has conflicts that must be resolved" shows up, click "Resolve Conflicts", and for each file keep only one version of the code for each instance of the yellow-highlighted-line-numbers and then click "Mark as resolved". When you have done this for all files, click "Commit merge", and ensure that you commit these changes into your feature branch if you are given the option. Click the "Pull" button in GitHub Desktop.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/5284f536-639e-4610-b156-5b8718997f29)|***Before merging the pull request,*** you must [run the code on the robot (see here for how to test)](https://github.com/Brighton-FTC/2024/wiki/Running-Code-on-the-Robot), and commit any bug fixes to the feature branch with GitHub Desktop. Click "Push" on GitHub Desktop to upload your bug fixes, and when you reload the pull request page the bug-fix commits should be visible.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/3edebfd4-4202-4171-a752-e833fed7b384)|If necessary, write notes by commenting on the pull request. If for some reason this pull request does nothing, explain why then click "Close with comment" to delete it. This should rarely be needed.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/2bbe1aaa-a76d-4d69-b682-e31824add8dc)|Once all bugs have been fixed and each part of the code has been thoroughly tested on an actual robot, click "Merge pull request" and "Confirm merge". This moves your code to the production-ready tested `main` branch. Then, drag the task into the "Done" section of the GitHub Project.|
+
+## Updating a feature's branch with code from the `main` branch
+|Image|Description|
+|---|---|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/7cd731fe-fc5e-4490-bd69-c7750824a4dc)|Sometimes you will want to merge code from the main branch (with already-tested features) to a work-in-progress branch for a feature. For example, one group has created an arm that works, and has been tested and merged to the `main` branch. Another group wants it in their branch for the drivetrain but does not have it, so they need to do the following:|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/d41e251e-6e45-4010-ab85-7f73c173f125)|Go to our GitHub.com code repository, and under the "Pull Requests" tab click "New Pull Request".|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/5c1b6fed-219e-4d02-bb02-19d5058e56fc)|Ensure the "compare" branch is `main` and the `base` branch is the one for the feature that is currently being worked on, in this case the drivetrain. Now click "Create Pull Request".|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/ff125654-5a47-45c5-841c-2ccb8a22991c)|Write a description and click "Create Pull Request".|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/d3dffe23-3aa9-414d-845b-5ccf4323abe9) and repeat for each file.<br/>![image](https://github.com/brightonfrc/2024/assets/69071853/d1dc0d26-1ade-426f-b07c-7021aa52006f)![image](https://github.com/brightonfrc/2024/assets/69071853/b91defc9-7256-495c-9b25-c4b8cfdd30e1)|Only if "This branch has conflicts that must be resolved" shows up, click "Resolve Conflicts", and for each file keep only one version of the code for each instance of the yellow-highlighted-line-numbers and then click "Mark as resolved". When you have done this for all files, click "Commit merge", and ensure that you "Create a new branch and commit updates". Name it `_update-` plus the name of the feature, in this case `drivetrain`.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/ba64701f-4020-4e97-9c24-04cdf343b264)|Click "Merge Pull Request", and click more buttons to merge the pull request.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/84176fca-4f1f-4527-a6fa-6734d77f1249)|If you created an `_update-`feature branch because of conflicts, click "Delete branch".|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/23d86384-7008-45f7-ac52-f7c2c98f9ad5)|Open GitHub Desktop then click "Fetch" and "Pull". The features from the `main` branch should now be in your feature development branch. Now it's time to debug it, and write whatever you need to do in that new feature with the code from the `main` branch.|
