@@ -2,5 +2,5 @@
 |---|
 |[🧑‍💻 `Code`](https://github.com/Brighton-FTC/2024)|
 |[🏠 `Wiki Home`](https://github.com/Brighton-FTC/2024/wiki)|
-|[🧾 `WPILib Docs`](https://docs.ftclib.org/)|
+|[🧾 `FTCLib Docs`](https://docs.ftclib.org/)|
 [☑️ `Project`](https://github.com/orgs/Brighton-FTC/projects/3)|
