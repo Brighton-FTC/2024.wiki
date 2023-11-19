@@ -3,7 +3,7 @@
 * Please read the following short theory articles first:
   * [The FTC Control System](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/The-FTC-Control-System)
 * Setting up the Development Environment
-  > :octocat: First, please check you have access to this organisation; you should see an `edit` button to the top right of this README. Otherwise, please follow the instructions here](https://github.com/Brighton-FTC/2024/wiki/Joining-on-GitHub).
+  > :octocat: First, please check you have access to this organisation; you should see an `edit` button to the top right of this README. Otherwise, [please follow the instructions here](https://github.com/Brighton-FTC/2024/wiki/Joining-on-GitHub).
   
   * Download and Install the IDE,  [Android Studio, here](https://developer.android.com/studio).
   * Locate an empty folder in File Explorer/an equivalent, where you want to save the code.
