@@ -5,7 +5,9 @@ https://ftc-docs.firstinspires.org/en/latest/ftc_ml/index.html
 Here are some general tips:
 
 ### Contact Mr Scott until he adds you as a Team Member and uploads the videos.
-To work with the ftc-ml toolchain, you have to be added to the team on FTC dashboard and given the Team Member role. Create a FTC dashboard account first, and then be relentless with this; talk to him about it every chance you get. Don't patiently wait for him until a week before the deadline like I did.
+To work with the ftc-ml toolchain, you have to be added to the team on FTC dashboard and given the Team Member role. Create a FTC dashboard account first, and then be relentless with this; talk to him about it every chance you get. Don't patiently wait for him until a week before the deadline like I did. Make your emails short and snappy to increase the chances of him reading it, and email him again if he doesn't do it. 
+
+These are drastic measures, but it's better than not having a TFOD model until 2 days before the deadline.
 
 Also, only Mentors can upload the videos to the ftc-ml toolchain platform. So send him a link to a Google Drive with the videos, and do this as soon as possible, because he won't upload them very fast.
 
