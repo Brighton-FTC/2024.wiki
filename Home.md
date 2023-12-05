@@ -31,4 +31,5 @@
 ## Advanced / Specific
 ### [👁 Computer Vision](https://github.com/Brighton-FTC/2024/wiki/Computer-Vision)
 ### [📖 Javadoc](https://github.com/Brighton-FTC/2024/wiki/How-to-Style-Javadoc)
+### [⚖️ Using the Gyro](https://github.com/Brighton-FTC/2024/wiki/Using-The-Gyro)
 ### [Tensorflow Tips](https://github.com/Brighton-FTC/2024/wiki/Tensorflow-with-ftc%E2%80%90ml-toolchain-tips)
