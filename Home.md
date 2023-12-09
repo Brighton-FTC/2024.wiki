@@ -21,11 +21,11 @@
 ### 3. [💻 Setting up the Development Environment](https://github.com/Brighton-FTC/2024/wiki/Setting-Up-The-Development-Environment)
 ## Writing Code
 ### 1. [A Complete Guide to Hardware Configuration](https://github.com/Brighton-FTC/2024/wiki/A-Complete-Guide-for-Hardware-Configuration)
-### 1. [🔌 Running code on a robot](https://github.com/Brighton-FTC/2024/wiki/Running-Code-on-a-Robot)
-### 2. [🏎️ Testing/Driving an FTC Robot in 60 seconds (Video)](https://brightoncollege.sharepoint.com/:v:/s/FRC2023/ERbIvgpprq5DqOJVYxasknAB9Jpui5R9jT29-Nqni4D9PQ?e=OuOong&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-### 3. [🥜 Editing code: in a nutshell](https://github.com/Brighton-FTC/2024/wiki/Editing-code-in-a-nutshell)
-### 4. [💾 Saving and Uploading Code](https://github.com/Brighton-FTC/2024/wiki/Saving-and-Uploading-Code)
-### 5. [🌿[Team Leaders Only] Using Branches, Pull Requests, and Merging](https://github.com/Brighton-FTC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)
+### 2. [🔌 Running code on a robot](https://github.com/Brighton-FTC/2024/wiki/Running-Code-on-a-Robot)
+### 3. [🏎️ Testing/Driving an FTC Robot in 60 seconds (Video)](https://brightoncollege.sharepoint.com/:v:/s/FRC2023/ERbIvgpprq5DqOJVYxasknAB9Jpui5R9jT29-Nqni4D9PQ?e=OuOong&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+### 4. [🥜 Editing code: in a nutshell](https://github.com/Brighton-FTC/2024/wiki/Editing-code-in-a-nutshell)
+### 5. [💾 Saving and Uploading Code](https://github.com/Brighton-FTC/2024/wiki/Saving-and-Uploading-Code)
+### 6. [🌿[Team Leaders Only] Using Branches, Pull Requests, and Merging](https://github.com/Brighton-FTC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)
 ## Organisation
 ### 1. [☑️ Using GitHub Projects](https://github.com/Brighton-FTC/2024/wiki/Using-GitHub-Projects)
 
