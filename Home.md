@@ -22,7 +22,7 @@
 
 ## Hardware
 ### 1. [A Complete Guide to Hardware Configuration](https://github.com/Brighton-FTC/2024/wiki/A-Complete-Guide-for-Hardware-Configuration)
-### 2. [🔌 Installing code on a robot](https://github.com/Brighton-FTC/2024/wiki/Running-Code-on-a-Robot)
+### 2. [🔌 Installing code on a robot](https://github.com/Brighton-FTC/2024/wiki/Installing-Code-on-a-Robot)
 ### 3. [🏎️ Testing/Driving an FTC Robot in 60 seconds (Video)](https://brightoncollege.sharepoint.com/:v:/s/FRC2023/ERbIvgpprq5DqOJVYxasknAB9Jpui5R9jT29-Nqni4D9PQ?e=OuOong&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ## Writing Code
