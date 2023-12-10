@@ -24,10 +24,10 @@ The Robot Controller and Driver Station can also be a smartphone, hence the diff
 3. Open the REV Hardware Client, and press Update on anything you see (except if it's the Robot Controller app and your repository is forked from the FtcRobotController repository (it should be, but isn't in 2023-2024), in which case [follow this guide](https://ftc-docs.firstinspires.org/en/latest/programming_resources/tutorial_specific/android_studio/fork_and_clone_github_repository/Fork-and-Clone-From-GitHub.html) to update.)
 
 ## Set up and Update Driver Station
-1. Find a USB-A to USB-C cable (the ones we're using in 2023 to 2024 should be orange)
+1. Find a USB-A to USB-C cable (the ones we're using in 2023 to 2024 should be orange, but if you can't find this someone's phone charger is likely to be identical)
 2. Charge the Driver Hub by connecting the USB-C end into the Driver Hub and the USB-A end into your computer or a charger
 3. Turn the Driver Hub on with the power button
-4. Swipe from up to down, and hold down the WiFi icon.
+4. Swipe from the very top of the screen to down, and hold down the WiFi icon.
 5. Connect to school WiFi 
 6. Go to Software Manager and press Update All
 
