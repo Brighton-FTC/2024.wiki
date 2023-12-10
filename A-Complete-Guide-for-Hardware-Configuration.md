@@ -36,7 +36,7 @@ The Robot Controller and Driver Station can also be a smartphone, hence the diff
 ## Pair the Driver Station to the Robot Controller 
 * [Use the link](https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/configuring_android/Configuring-Your-Android-Devices.html#pairing-the-driver-station-to-the-robot-controller)
 * Ignore the content about smartphones.
-* Our current Control Hub's password for the 2023 to 2024 season is TeddyBear (in pascal case) (Ask your senior for the WiFi password in later seasons.)
+* Ask your senior for the WiFi password.
 * If you cannot connect to the Control Hub at all and none of the passwords work, reset the Control Hub and use the default password. [Use this link to reset.](https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/managing_control_hub/Managing-a-Control-Hub.html#resetting-a-control-hub) 
 
 ## Connect your devices to the Robot Controller with wiring 
