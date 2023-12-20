@@ -1,4 +1,4 @@
-#Joystick Mapping
+# Joystick Mapping
 
 brightoncollege.lib has joystick mappings which take in a joystick input (-1.0 to 1.0) and return a value. 
 
