@@ -14,6 +14,26 @@ A much better explanation of bulk reads can be found in `ConceptMotorBulkRead` i
 TLDR: Manually clearing the cache is the most efficient way of reads. 
 At `init()`, go through all of your LynxModules (representation of Expansion Hub or Control Hub in code) and set bulk caching mode to be `MANUAL`. 
 At `loop()`, clear the bulk cache for every LynxModule before reading from motors. 
-Now you can do all the reads you want without any penalty.
 
-For a demonstration of this in code, refer to `ConceptMotorBulkRead` again.
+However, one should still only read from motors once every loop, save it somewhere, and then pass it around as needed, as that is guaranteed to be the fastest. 
+
+## Component Classes and Bulk Reads
+
+<details>
+<summary>Read only if in 2023-2024 or interested in software architecture</summary><br>
+
+In the 2023 to 2024 season, we are using component classes. 
+
+Having one giant bloated OpMode with all of the functionality of the robot is bad programming practice. 
+Disadvantages:
+* It makes code harder to debug, as to test one function of the robot, all the other functions will get in the way.
+* Increases the chances of merge conflicts.
+* Harder to read and less organised (If a programmer needs to find the CV code, they shouldn’t have to look for it in the arm code.)
+
+We decided to have the functionality of each component of the robot in a separate class. (e.g. drivetrain in MecanumDrivetrain.java, arm in ArmComponent.java). These components have getters (methods that return a field) for velocity and position of their systems, which used to directly read from the motor.
+
+Now, a `read()` method of every component is manually called in every loop before using getters. `read()` simply reads from the motors and then saves it in a private field. The getters now return the value in those private fields. 
+
+<b>It is imperative that `read()` is called every loop, or the getters will return bad values! </b>
+
+</details>
