@@ -76,7 +76,8 @@ Two tags we will use in methods
 <details>
 <summary>What the code should look like</summary>
 
-```/**
+```
+/**
  * <p>This is a simple description of the method. . .
  * <a href="http://www.supermanisthegreatest.com">Superman!</a>
  * </p>
@@ -86,8 +87,8 @@ Two tags we will use in methods
 public int successfullyAttacked(int incomingDamage) {
     // do things
     return 0;
-}```
-
+}
+```
 </details>
 
 - When you're done, hover over the class name to check it's all formatted correctly.
