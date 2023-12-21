@@ -99,9 +99,32 @@ a. Use your Driver Hub to initialize and run the PID Tuner OpMode you have made.
 
 b. Check all the telemetry boxes so they appear on your graph.
 
-c. Make edits to the static variables by changing the values in the boxes and pressing the Save (flash drive) button. From there, follow conventional tuning advice.
-
+c. Make edits to the static variables by changing the values in the boxes and pressing the Save (flash drive) button. 
 
 [Video Source](https://youtu.be/E6H6Nqe6qJo?si=PhBHLR_HwowwEyck)
 
+# Tuning PIDF
 
+## Each Coefficient
+
+* kP is for the main push force, and corrects for error in position. 
+* kI is for when it settles down, but doesn't quite reach where it's supposed to be. (when the system stops because the current position is really close to where it needs to be, and kP and kD give such a small output that it can't overcome friction - kI means "give the motor a bit larger shove if we aren't at the desired position yet")
+* kD is to stop it going way too fast, and corrects for error in velocity (reaching the setpoint, but going too fast).
+* kF is supposed to counteract gravity, so once kF is applied, you have a symmetric situation for PID to work with (PID by itself can't handle non-symmetric situations well).
+
+## Instructions
+
+1. Start with kF first - set kI and kD to 0 and kP to something sensible, and increase kF until just about holds itself due to gravity when you aren't telling it to go somewhere (so if you move the motor manually, it will do so without resistance, and it takes the same amount of force both ways.)
+
+2. Start with kP, kI and kD as all 0.
+
+3. Increase kP until it overshoots slightly, and there are oscillations around the target that dampen with time. (Make sure it doesn't jitter too much, but still has enough power to drive it to the setpoint at good speed)
+
+4. Increase kD until it slows down on time and no overshoot occurs.
+
+5. If there is steady state error (the line does not move, but not at the target), increase kI until it is corrected. (It is easy to increase kI too much, so increase it very slowly.)
+
+6. Start balancing kI and kD if needed.
+
+## Notes about kI:
+Only increase kI when you are happy with the amount of jitter and how quickly the arm reaches rest, but it doesn't quite get to where it's supposed to be. 
