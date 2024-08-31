@@ -40,3 +40,4 @@
 ### [🛞 Using Encoders to Control Motor Position](https://github.com/Brighton-FTC/2024/wiki/Using-Encoders-to-Control-Motor-Position)
 ### [📷 Tensorflow Tips](https://github.com/Brighton-FTC/2024/wiki/Tensorflow-with-ftc%E2%80%90ml-toolchain-tips)
 ### [🧠 PIDF Tips and Bits](https://github.com/Brighton-FTC/2024/wiki/PIDF-Tips-and-Bits)
+### [🧑‍💻 DevOps: Dealing with a New FTC Season](https://github.com/Brighton-FTC/2024/wiki/Dealing-with-a-New-FTC-Season)
